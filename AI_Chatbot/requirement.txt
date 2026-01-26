@@ -1,0 +1,7 @@
+python-dotenv
+langchain_huggingface
+langchain_core
+langachain
+os
+
+
